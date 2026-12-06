@@ -123,7 +123,7 @@
     logoutBtn.addEventListener('click', () => {
     if (confirm('Log out of CARE?')) {
       localStorage.removeItem('care_current_user'); // Clear the session
-      window.location.href = 'index.html';          // Hard redirect to login
+      window.location.href = 'Final_WD/index.html';          // Hard redirect to login
     }
   });
 
